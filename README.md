@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36483793/README.md)
+
 ![Joaquín Depaulo — Game Developer | Gameplay & Systems Programming — Independent developer alias: S1LenTT](assets/profile-header.png)
 
 I am a game developer focused on gameplay programming,
